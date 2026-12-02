@@ -3,10 +3,10 @@
 
 Name:		texlive-%{tl_name}
 Version:	%{tl_revision}
-Release:	1
+Release:	2
 Summary:	French
 Group:		Publishing
-URL:		https://www.ctan.org/pkg/collection-langfrench
+URL:		https://tug.org/texlive/
 License:	LPPL
 Source0:	https://mirrors.ctan.org/systems/texlive/tlnet/archive/collection-langfrench.r%{tl_revision}.tar.xz
 BuildArch:	noarch
